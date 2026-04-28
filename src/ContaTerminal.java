@@ -24,8 +24,9 @@ public class ContaTerminal {
 
         sc.close();
 
-        System.out.println("Olá " + nomeCliente + ", obrigado por criar uma conta em nosso banco, sua agência é "
-                + agencia + ", conta " + numeroConta + " e seu saldo " + saldo + " já está disponível para saque.");
+        String mensagem = String.format("Olá %s, obrigado por criar uma conta em nosso banco, sua agência é %s, conta %d e seu saldo %s já está disponível para saque.",
+                nomeCliente, agencia, numeroConta, saldo);
+        System.out.println(mensagem);
 
     }
 }
